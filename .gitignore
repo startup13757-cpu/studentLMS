@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Environments
+.env
+.venv
+venv/
+
+# Streamlit
+.streamlit/
+
+# Training Data
+Images/
+Attendance/
+forum_attachments/
+system_data/
+
+# DB
+app_data.db
+
+# Models
+*.yml
+*.yaml
+app/models/*.yml
+app/models/*.xml
+app/models/*.npy
+app/models/*.dat
+app/models/*.h5
+
+# Logs
+*.log
+*.txt
+
+# Misc
+.DS_Store
+Thumbs.db
+*.tmp
